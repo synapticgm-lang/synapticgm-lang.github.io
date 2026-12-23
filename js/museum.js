@@ -16,7 +16,23 @@
         navToggle.setAttribute("aria-expanded", "false");
       });
     });
+
+    document.addEventListener("keydown", function (event) {
+      if (event.key === "Escape" && nav.classList.contains("is-open")) {
+        nav.classList.remove("is-open");
+        navToggle.setAttribute("aria-expanded", "false");
+        navToggle.focus();
+      }
+    });
   }
+
+  var current = window.location.pathname.split("/").pop() || "index.html";
+  document.querySelectorAll(".site-nav a, .footer-links a").forEach(function (link) {
+    var href = (link.getAttribute("href") || "").split("#")[0];
+    if (href === current || (current === "" && href === "index.html")) {
+      link.setAttribute("aria-current", "page");
+    }
+  });
 
   function setupTabs(root) {
     var tabs = Array.prototype.slice.call(root.querySelectorAll('[role="tab"]'));
