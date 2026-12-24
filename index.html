@@ -15,7 +15,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/museum.css?v=2">
+  <link rel="stylesheet" href="css/museum.css?v=3">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -31,6 +31,7 @@
       <button class="nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="site-nav">Menu</button>
       <nav class="site-nav" id="site-nav" data-nav aria-label="Primary">
         <ul>
+          <li><a href="index.html#restore">Try restoration</a></li>
           <li><a href="index.html#museum">The museum</a></li>
           <li><a href="index.html#wings">Wings</a></li>
           <li><a href="families.html">Parent FAQ</a></li>
@@ -64,6 +65,74 @@
             <li>Play at your own pace, with progress saved on the device</li>
           </ul>
         </aside>
+      </div>
+    </section>
+
+    <section class="restore-section" id="restore">
+      <div class="wrap">
+        <article class="restore-card" data-restore>
+          <div class="restore-copy">
+            <p class="eyebrow">A short museum visit</p>
+            <h2>Try a 5-Second Restoration</h2>
+            <p>A dusty Golden Ankh is waiting on the pedestal. Tap or press Enter four times to brush it clean. This is a tiny taste of the restoration work in the full game.</p>
+            <button class="restore-mute" type="button" data-restore-mute aria-pressed="false">Sound on</button>
+          </div>
+
+          <div class="restore-play">
+            <div class="restore-stage" data-restore-stage>
+              <div class="restore-pops" data-restore-pops aria-hidden="true"></div>
+              <div class="restore-fx" data-restore-fx aria-hidden="true"></div>
+              <button class="restore-relic" type="button" data-restore-tap aria-describedby="restore-help">
+                <span class="visually-hidden">Brush the Golden Ankh</span>
+                <svg class="restore-ankh" viewBox="0 0 160 220" role="img" aria-hidden="true">
+                  <defs>
+                    <linearGradient id="ankhGold" x1="0" y1="0" x2="1" y2="1">
+                      <stop offset="0%" stop-color="#f6e2a4"/>
+                      <stop offset="45%" stop-color="#d4a84a"/>
+                      <stop offset="100%" stop-color="#8d6420"/>
+                    </linearGradient>
+                    <linearGradient id="ankhDust" x1="0" y1="0" x2="0" y2="1">
+                      <stop offset="0%" stop-color="#8a7354"/>
+                      <stop offset="100%" stop-color="#5c4a34"/>
+                    </linearGradient>
+                  </defs>
+                  <ellipse cx="80" cy="58" rx="34" ry="40" fill="none" stroke="url(#ankhGold)" stroke-width="16"/>
+                  <rect x="70" y="92" width="20" height="96" rx="8" fill="url(#ankhGold)"/>
+                  <rect x="38" y="108" width="84" height="18" rx="8" fill="url(#ankhGold)"/>
+                  <g class="restore-dust" data-restore-dust>
+                    <ellipse cx="80" cy="58" rx="42" ry="48" fill="url(#ankhDust)" opacity="0.72"/>
+                    <rect x="64" y="90" width="32" height="102" rx="10" fill="#6d5840" opacity="0.7"/>
+                    <rect x="32" y="104" width="96" height="26" rx="10" fill="#7a6246" opacity="0.68"/>
+                    <circle cx="58" cy="46" r="7" fill="#cbb892" opacity="0.45"/>
+                    <circle cx="104" cy="78" r="9" fill="#b89a6d" opacity="0.4"/>
+                    <circle cx="86" cy="140" r="8" fill="#d2be96" opacity="0.35"/>
+                  </g>
+                </svg>
+              </button>
+              <div class="restore-pedestal" aria-hidden="true"></div>
+            </div>
+
+            <div class="restore-meter">
+              <div class="restore-meter-label">
+                <span id="restore-help">Tap the ankh to brush away the dust.</span>
+                <span data-restore-count>0 / 4</span>
+              </div>
+              <div class="restore-bar" role="progressbar" aria-valuemin="0" aria-valuemax="4" aria-valuenow="0" data-restore-bar>
+                <span data-restore-fill></span>
+              </div>
+              <p class="restore-live" data-restore-live aria-live="polite"></p>
+            </div>
+          </div>
+
+          <div class="restore-complete" data-restore-complete hidden>
+            <p class="restore-plaque">Golden Ankh — Ancient Egypt • Restored!</p>
+            <p>In ancient Egypt the ankh stood for life. A careful brush is enough to bring this one back to the gallery.</p>
+            <div class="restore-complete-actions">
+              <button class="btn btn-ghost" type="button" data-restore-again>Restore again</button>
+              <a class="btn btn-brass" href="mailto:synapticgm@gmail.com?subject=Mythvault%3A%20Idle%20Museum%20testing">Join testing</a>
+            </div>
+          </div>
+        </article>
       </div>
     </section>
 
@@ -276,6 +345,7 @@
       </nav>
     </div>
   </footer>
-  <script src="js/museum.js?v=2"></script>
+  <script src="js/museum.js?v=3"></script>
+  <script src="js/restore.js?v=3"></script>
 </body>
 </html>
