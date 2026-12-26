@@ -1,17 +1,423 @@
 <!DOCTYPE html>
 <html lang="en-GB">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Mythvault Games</title>
-<style>body{font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;line-height:1.6;max-width:46rem;margin:0 auto;padding:1.5rem 1rem;color:#222;background:#fffdf8}h1,h2{line-height:1.25}table{border-collapse:collapse;width:100%;margin:1rem 0;font-size:.95rem}th,td{border:1px solid #cfc8b8;padding:.5rem;text-align:left;vertical-align:top}th{background:#f1ead8}a{color:#1a5fb4}footer{margin-top:2rem;font-size:.9rem;color:#555}</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mythvault: Idle Museum — a family-friendly museum game for Android</title>
+  <meta name="description" content="Mythvault: Idle Museum is a cosy, family-friendly idle museum game for Android. Acquire, restore, exhibit and tour legendary treasures from the world's myths.">
+  <meta name="theme-color" content="#1b1410">
+  <link rel="canonical" href="https://synapticgm-lang.github.io/">
+  <meta property="og:title" content="Mythvault: Idle Museum">
+  <meta property="og:description" content="A cosy, kid-safe idle museum game for Android. Everything paid can also be earned free by playing.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://synapticgm-lang.github.io/">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/museum.css?v=5">
 </head>
 <body>
-<h1>Mythvault Games</h1>
-<p>Home of <strong>Mythvault: Idle Museum</strong>, a family-friendly idle game about running a museum of myths and legends on Android.</p>
-<ul>
-<li><a href="mythvault/privacy/">Privacy policy for Mythvault: Idle Museum</a></li>
-</ul>
-<p>Questions or feedback? Email <a href="mailto:synapticgm@gmail.com">synapticgm@gmail.com</a>.</p>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html">
+        <img src="assets/mark.svg" alt="">
+        <span>
+          <strong>Mythvault</strong>
+          <span>Idle Museum</span>
+        </span>
+      </a>
+      <button class="nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <nav class="site-nav" id="site-nav" data-nav aria-label="Primary">
+        <ul>
+          <li><a href="index.html#restore">Try restoration</a></li>
+          <li><a href="index.html#museum">The museum</a></li>
+          <li><a href="index.html#features">Features</a></li>
+          <li><a href="index.html#wings">Wings</a></li>
+          <li><a href="families.html">Parent FAQ</a></li>
+          <li><a href="press.html">Press kit</a></li>
+          <li><a href="support.html">Support</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div>
+          <p class="eyebrow">SynapticGM Games · Android</p>
+          <h1>Mythvault: Idle Museum</h1>
+          <p class="lede">Acquire, restore, exhibit and tour legendary treasures from across the world's myths. A cosy, family-friendly idle museum game for Android, made for children and grown-ups who like to take their time.</p>
+          <div class="hero-actions">
+            <a class="btn btn-brass" href="mailto:synapticgm@gmail.com?subject=Mythvault%3A%20Idle%20Museum%20testing">Join testing</a>
+            <a class="btn btn-ghost" href="families.html">Parent FAQ</a>
+          </div>
+        </div>
+        <aside class="hero-card" aria-labelledby="play-status">
+          <p class="status-pill">Coming soon on Google Play</p>
+          <h2 id="play-status">The doors are not open yet</h2>
+          <p>Mythvault: Idle Museum is still in testing. There is no public Play Store listing to share at the moment. If you would like to help try a build, write to the studio and we will reply when a place is available.</p>
+          <ul class="meta-list">
+            <li>Package: <strong>com.synapticgm.mythvaultidle</strong></li>
+            <li>Designed for ages 9 and over</li>
+            <li>No forced ads. Optional ads are G-rated</li>
+            <li>Play at your own pace, with progress saved on the device</li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+    <section class="restore-section" id="restore">
+      <div class="wrap">
+        <article class="restore-card" data-restore>
+          <div class="restore-copy">
+            <p class="eyebrow">A short museum visit</p>
+            <h2>Try a 5-Second Restoration</h2>
+            <p>A dusty Golden Ankh is waiting on the pedestal. Tap or press Enter four times to brush it clean. This is a tiny taste of the restoration work in the full game.</p>
+            <button class="restore-mute" type="button" data-restore-mute aria-pressed="false">Sound on</button>
+          </div>
+
+          <div class="restore-play">
+            <div class="restore-stage" data-restore-stage>
+              <div class="restore-pops" data-restore-pops aria-hidden="true"></div>
+              <div class="restore-fx" data-restore-fx aria-hidden="true"></div>
+              <button class="restore-relic" type="button" data-restore-tap aria-describedby="restore-help">
+                <span class="visually-hidden">Brush the Golden Ankh</span>
+                <svg class="restore-ankh" viewBox="0 0 160 220" role="img" aria-hidden="true">
+                  <defs>
+                    <linearGradient id="ankhGold" x1="0" y1="0" x2="1" y2="1">
+                      <stop offset="0%" stop-color="#f6e2a4"/>
+                      <stop offset="45%" stop-color="#d4a84a"/>
+                      <stop offset="100%" stop-color="#8d6420"/>
+                    </linearGradient>
+                    <linearGradient id="ankhDust" x1="0" y1="0" x2="0" y2="1">
+                      <stop offset="0%" stop-color="#8a7354"/>
+                      <stop offset="100%" stop-color="#5c4a34"/>
+                    </linearGradient>
+                  </defs>
+                  <ellipse cx="80" cy="58" rx="34" ry="40" fill="none" stroke="url(#ankhGold)" stroke-width="16"/>
+                  <rect x="70" y="92" width="20" height="96" rx="8" fill="url(#ankhGold)"/>
+                  <rect x="38" y="108" width="84" height="18" rx="8" fill="url(#ankhGold)"/>
+                  <g class="restore-dust" data-restore-dust>
+                    <ellipse cx="80" cy="58" rx="42" ry="48" fill="url(#ankhDust)" opacity="0.72"/>
+                    <rect x="64" y="90" width="32" height="102" rx="10" fill="#6d5840" opacity="0.7"/>
+                    <rect x="32" y="104" width="96" height="26" rx="10" fill="#7a6246" opacity="0.68"/>
+                    <circle cx="58" cy="46" r="7" fill="#cbb892" opacity="0.45"/>
+                    <circle cx="104" cy="78" r="9" fill="#b89a6d" opacity="0.4"/>
+                    <circle cx="86" cy="140" r="8" fill="#d2be96" opacity="0.35"/>
+                  </g>
+                </svg>
+              </button>
+              <div class="restore-pedestal" aria-hidden="true"></div>
+            </div>
+
+            <div class="restore-meter">
+              <div class="restore-meter-label">
+                <span id="restore-help">Tap the ankh to brush away the dust.</span>
+                <span data-restore-count>0 / 4</span>
+              </div>
+              <div class="restore-bar" role="progressbar" aria-valuemin="0" aria-valuemax="4" aria-valuenow="0" data-restore-bar>
+                <span data-restore-fill></span>
+              </div>
+              <p class="restore-live" data-restore-live aria-live="polite"></p>
+            </div>
+          </div>
+
+          <div class="restore-complete" data-restore-complete hidden>
+            <p class="restore-plaque">Golden Ankh — Ancient Egypt • Restored!</p>
+            <p>In ancient Egypt the ankh stood for life. A careful brush is enough to bring this one back to the gallery.</p>
+            <div class="restore-complete-actions">
+              <button class="btn btn-ghost" type="button" data-restore-again>Restore again</button>
+              <a class="btn btn-brass" href="mailto:synapticgm@gmail.com?subject=Mythvault%3A%20Idle%20Museum%20testing">Join testing</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="museum">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow">How a visit works</p>
+          <h2>A museum you keep, one quiet hour at a time</h2>
+          <p>You look after a growing collection. Relics arrive dusty and incomplete. With care, they become exhibits worth walking past twice.</p>
+        </div>
+        <div class="loop-grid">
+          <article class="plaque">
+            <p class="plaque-kicker">01</p>
+            <h3>Acquire</h3>
+            <p>Find legendary pieces from river kingdoms, northern sagas, island seas and older stone halls.</p>
+          </article>
+          <article class="plaque">
+            <p class="plaque-kicker">02</p>
+            <h3>Restore</h3>
+            <p>Brush, mend and study each relic until the story on its label can be read clearly.</p>
+          </article>
+          <article class="plaque">
+            <p class="plaque-kicker">03</p>
+            <h3>Exhibit</h3>
+            <p>Place treasures in the right wing, so the museum feels like a collection rather than a storeroom.</p>
+          </article>
+          <article class="plaque">
+            <p class="plaque-kicker">04</p>
+            <h3>Tour</h3>
+            <p>Walk the galleries, welcome visitors, and watch the museum earn its keep while you are away.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="features">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow">As the museum grows</p>
+          <h2>Ledgers, tours and better stands</h2>
+          <p>Once a relic is restored, there is more to do than leave it on a shelf. These parts of the museum keep a growing collection easy to follow.</p>
+        </div>
+        <div class="card-grid">
+          <article class="fact-card">
+            <h3>Curator's Ledger</h3>
+            <p>Nine curated milestone goals and rewards as your museum grows.</p>
+          </article>
+          <article class="fact-card">
+            <h3>Collector's Almanac</h3>
+            <p>Track every restored relic and museum collection in one place.</p>
+          </article>
+          <article class="fact-card">
+            <h3>Touring Exhibitions</h3>
+            <p>Send restored relics out on themed touring shows to earn touring stamps.</p>
+          </article>
+          <article class="fact-card">
+            <h3>Relic Star Mastery</h3>
+            <p>Level up individual relics through star mastery tiers for lasting tip bonuses.</p>
+          </article>
+          <article class="fact-card">
+            <h3>Upgradeable Museum Stands</h3>
+            <p>Upgrade centrepiece displays as wings grow.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="wings">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow">Around the museum</p>
+          <h2>Wings, halls and optional games</h2>
+          <p>Begin in the Entrance Hall, then wander nine museum wings. Restoration sits at the heart of the visit. Seven optional mini-games wait nearby when you want a change of pace.</p>
+        </div>
+
+        <div class="tabs" data-tabs>
+          <div class="tab-list" role="tablist" aria-label="Museum showcase">
+            <button type="button" role="tab" id="tab-wings" aria-controls="panel-wings" aria-selected="true">Museum wings</button>
+            <button type="button" role="tab" id="tab-games" aria-controls="panel-games" aria-selected="false" tabindex="-1">Mini-games</button>
+          </div>
+
+          <div class="panel" role="tabpanel" id="panel-wings" aria-labelledby="tab-wings">
+            <div class="card-grid">
+              <article class="fact-card">
+                <div class="wing-mark" aria-hidden="true">I</div>
+                <h3>Entrance Hall</h3>
+                <p>The first room of the museum. Tickets, a map of the galleries, and the first labels that teach you how a visit works.</p>
+              </article>
+              <article class="fact-card">
+                <div class="wing-mark" aria-hidden="true">II</div>
+                <h3>Nile</h3>
+                <p>River light, scarabs, reed boats and treasures from the myths of ancient Egypt.</p>
+              </article>
+              <article class="fact-card">
+                <div class="wing-mark" aria-hidden="true">III</div>
+                <h3>Europe / Norse Myths</h3>
+                <p>Halls of gods, carved runes, forest tales and the long winter stories of the north.</p>
+              </article>
+              <article class="fact-card">
+                <div class="wing-mark" aria-hidden="true">IV</div>
+                <h3>East Asia &amp; Americas</h3>
+                <p>Jade, painted screens, feathered stories and masks from traditions across two wide regions.</p>
+              </article>
+              <article class="fact-card">
+                <div class="wing-mark" aria-hidden="true">V</div>
+                <h3>Dragons</h3>
+                <p>Scales, hoards and the long shadows of wyrms, kept behind glass rather than chased across a battlefield.</p>
+              </article>
+              <article class="fact-card">
+                <div class="wing-mark" aria-hidden="true">VI</div>
+                <h3>Magic Vessels</h3>
+                <p>Lamps, cups, cauldrons and jars whose power is in the story they carry.</p>
+              </article>
+              <article class="fact-card">
+                <div class="wing-mark" aria-hidden="true">VII</div>
+                <h3>Sea</h3>
+                <p>Tide chests, shells, figureheads and myths that belong to harbours and open water.</p>
+              </article>
+              <article class="fact-card">
+                <div class="wing-mark" aria-hidden="true">VIII</div>
+                <h3>Weapons</h3>
+                <p>Legendary arms shown as museum pieces, with labels about craft, legend and the people who kept them.</p>
+              </article>
+              <article class="fact-card">
+                <div class="wing-mark" aria-hidden="true">IX</div>
+                <h3>Phoenix</h3>
+                <p>Fire birds, sun relics and stories of return, renewal and a second life after ash.</p>
+              </article>
+              <article class="fact-card">
+                <div class="wing-mark" aria-hidden="true">X</div>
+                <h3>Dinosaur Hall</h3>
+                <p>A family favourite of bones, footprints and deep time, sitting beside the mythic galleries.</p>
+              </article>
+            </div>
+          </div>
+
+          <div class="panel" role="tabpanel" id="panel-games" aria-labelledby="tab-games" hidden>
+            <div class="panel-grid">
+              <article>
+                <h3>Restoration &amp; Brushing</h3>
+                <p>The everyday work of the museum. Dust a find, repair a break, and learn what you are holding before it goes on display. This is part of the main visit, not a side stall.</p>
+              </article>
+              <article>
+                <h3>Seven optional mini-games</h3>
+                <p>These are there if you want them. None of them is required to keep the museum running, and none of them uses paid random rewards.</p>
+              </article>
+            </div>
+            <div class="card-grid" style="margin-top:1rem">
+              <article class="fact-card">
+                <h3>Myth Quizzes</h3>
+                <p>Short questions about the stories behind the labels. A calm way to notice what you have already restored.</p>
+              </article>
+              <article class="fact-card">
+                <h3>Spot the Fake</h3>
+                <p>Look closely. One piece on the table does not belong with the others.</p>
+              </article>
+              <article class="fact-card">
+                <h3>Spot the Difference</h3>
+                <p>Two gallery views, a handful of changes, and as much time as you like.</p>
+              </article>
+              <article class="fact-card">
+                <h3>Relic Rush</h3>
+                <p>A brisk sorting game for days when you want a little more bustle in the workroom.</p>
+              </article>
+              <article class="fact-card">
+                <h3>Oware</h3>
+                <p>A traditional sowing game, played with seeds and patience.</p>
+              </article>
+              <article class="fact-card">
+                <h3>Senet</h3>
+                <p>An ancient race game of chance and care, presented as a museum pastime.</p>
+              </article>
+              <article class="fact-card">
+                <h3>Royal Game of Ur</h3>
+                <p>A board from the old city of Ur, set out for visitors who enjoy a slower contest.</p>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="community">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow">Beta Event and Community Submissions</p>
+          <h2>Help look after the museum</h2>
+          <p>Once Mythvault: Idle Museum is public on Google Play, players will see these notes in the game. All old buildings have bugs — and we need help finding them. Send reports, ideas and artwork to the same studio address used for support: <a href="mailto:synapticgm@gmail.com">synapticgm@gmail.com</a>.</p>
+        </div>
+        <div class="card-grid">
+          <article class="fact-card">
+            <h3>Beta Event — Bug Rewards</h3>
+            <p>If you report a genuine new bug that the team was not already aware of, you receive in-game freebies. Please say what you were doing, what you expected, and what happened instead.</p>
+          </article>
+          <article class="fact-card">
+            <h3>Game Suggestions &amp; Modes</h3>
+            <p>If you suggest a feature, improvement or game mode that the developers decide to build, you receive in-game freebies and your chosen display name in the game's Community Credits.</p>
+          </article>
+          <article class="fact-card">
+            <h3>How to send something</h3>
+            <p>Use the existing support email. There is no separate form. A parent or guardian should send the message if the player is under 18.</p>
+          </article>
+        </div>
+
+        <div class="community-terms">
+          <h3>Submitting original art or ideas</h3>
+          <p>Anyone donating ideas, images or art for Mythvault: Idle Museum must confirm all three of these points in the same message:</p>
+          <ol class="terms-list">
+            <li><strong>Original human-made work.</strong> It is your own original work and not AI-generated.</li>
+            <li><strong>Royalty-free permission.</strong> You authorise SynapticGM Games to use, adapt and include the submitted material in Mythvault: Idle Museum royalty-free, with no payment or ongoing obligation owed.</li>
+            <li><strong>Age, parental permission and credits.</strong> Contributors must be 18 or over, or have a parent or guardian's permission. Accepted contributions are credited by a safe display name or handle in the in-game credits. A child's full real name is never published.</li>
+          </ol>
+          <div class="hero-actions">
+            <a class="btn btn-brass" href="mailto:synapticgm@gmail.com?subject=Mythvault%3A%20Idle%20Museum%20community%20submission">Email a submission</a>
+            <a class="btn btn-ghost" href="support.html">Support page</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section family-band" id="families">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow">For parents and families</p>
+          <h2>Clear rules, written plainly</h2>
+          <p>Mythvault: Idle Museum is a kid-safe museum game for mixed ages, including children from 9. Everything paid can also be earned free by playing. The notes below match the way the game is built.</p>
+        </div>
+        <div class="card-grid">
+          <article class="fact-card">
+            <h3>A neutral age question</h3>
+            <p>On first launch the game asks a plain age question. It does not assume a child or an adult, and it does not dress the question up as a puzzle.</p>
+          </article>
+          <article class="fact-card">
+            <h3>No forced ads</h3>
+            <p>There are no forced ads. Optional rewarded videos are G-rated and not personalised by default. Personalised G-rated ads are only available if the player is 13 or over and Google's consent form has been completed.</p>
+          </article>
+          <article class="fact-card">
+            <h3>No loot boxes</h3>
+            <p>Purchases are deterministic. You see what you are buying. There is no paid random reward and no loot box.</p>
+          </article>
+          <article class="fact-card">
+            <h3>Paid items can be earned</h3>
+            <p>Every paid item is also earnable free by playing. Museum Patron is a one-off purchase at £4.99, or 300 Myth Shards. Grand Patron is a one-off purchase at £9.99, or 1,000 Myth Shards.</p>
+          </article>
+        </div>
+        <div class="hero-actions">
+          <a class="btn btn-brass" href="families.html">Read the Parent FAQ</a>
+          <a class="btn btn-ghost" href="mythvault/privacy/">Privacy policy</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap">
+        <div class="plaque cta-panel">
+          <p class="eyebrow">Google Play</p>
+          <h2>Coming soon. Testing is open by invitation.</h2>
+          <p>We will not point you at a store page that does not exist yet. If you are a parent, teacher or journalist and would like a testing build, press notes, or a quiet conversation about the family settings, email the studio.</p>
+          <div class="cta-row">
+            <a class="btn btn-brass" href="mailto:synapticgm@gmail.com?subject=Mythvault%3A%20Idle%20Museum%20testing">Join testing</a>
+            <a class="btn btn-ghost" href="support.html">Contact support</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-grid">
+      <div>
+        <strong>Mythvault: Idle Museum</strong>
+        <p>A family-friendly idle museum game from SynapticGM Games. Contact <a href="mailto:synapticgm@gmail.com">synapticgm@gmail.com</a>.</p>
+      </div>
+      <nav class="footer-links" aria-label="Footer">
+        <a href="mythvault/privacy/">Privacy Policy</a>
+        <a href="families.html">Parent FAQ</a>
+        <a href="support.html">Support</a>
+        <a href="press.html">Press kit</a>
+        <a href="index.html#community">Community</a>
+        <a href="app-ads.txt">app-ads.txt</a>
+      </nav>
+    </div>
+  </footer>
+  <script src="js/museum.js?v=3"></script>
+  <script src="js/restore.js?v=3"></script>
 </body>
 </html>
